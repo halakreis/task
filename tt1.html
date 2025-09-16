@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+       *{
+         color: white;
+         font-family: "Poppins";
+         font-weight: 400 600;
+       }
+       body{
+        background-color: hsl(257, 40%, 49%);
+        background-image: url(file:///C:/Users/Hamzah/AppData/Local/Temp/ba417fa4-f945-4d78-995d-db22e0b6fd66_huddle-landing-page-with-single-introductory-section-master.zip.d66/huddle-landing-page-with-single-introductory-section-master/images/bg-desktop.svg);
+       }
+       div{
+        display:grid;
+        grid-template-areas: "h h h h h" "m m m s s" "m m m s s" "m m m s s" "f f f f f";
+       }
+       header{
+        grid-area: h;
+       }
+       main{
+        grid-area: m;
+       }
+       section{
+        grid-area: s;
+        margin-left: 15px;
+       }
+       footer{
+        grid-area: f;
+        display: inline-flex;
+        justify-content: flex-end;
+        padding: 10px;
+       }
+       button{
+        background-color: white;
+        color: hsl(257, 40%, 49%);
+        width: 150px;
+        height: 50px;
+        border: 1px solid transparent;
+        border-radius: 10px;
+        margin-left: 30%;
+       }
+       button:hover{
+        background-color: hsl(300, 69%, 71%);
+        color: white;
+       }
+       footer img:first-child:hover{
+           src:"https://img.icons8.com/windows/32/e182e8/facebook-new.png";
+       }
+        footer img:nth-child(2){
+           src:"https://img.icons8.com/sf-ultralight/25/e182e8/twitter-circled.png";
+       }
+        footer img:last-child:hover{
+           src:"https://img.icons8.com/forma-light-filled/24/e182e8/instagram-new.png";
+       }
+    </style>
+</head>
+<body>
+ <div>
+    <header>
+        <img src="file:///C:/Users/Hamzah/AppData/Local/Temp/1415a160-1154-4251-b0c7-7183a6c5fbbe_huddle-landing-page-with-single-introductory-section-master.zip.bbe/huddle-landing-page-with-single-introductory-section-master/images/logo.svg">
+    </header>
+    <main>
+      <img src="file:///C:/Users/Hamzah/AppData/Local/Temp/756debb4-a644-4751-b090-7b8c68234ede_huddle-landing-page-with-single-introductory-section-master.zip.ede/huddle-landing-page-with-single-introductory-section-master/images/illustration-mockups.svg" alt=""> 
+    </main>
+    <section>
+       <h1>Build The Community Your Fans Will Love</h1>
+       <p>Huddle re-imagines the way we build communities. You have a voice, but so does your audience. Create connections with your users as you engage in genuine discussion.</p>
+       <button>Register</button>
+    </section>
+    <footer>
+        <img width="32" height="32" src="https://img.icons8.com/windows/32/FFFFFF/facebook-new.png" alt="facebook-new"/>
+        <img width="32" height="32" src="https://img.icons8.com/ios/50/FFFFFF/twitter-circled--v1.png" alt="twitter-circled--v1"/>
+        <img width="32" height="32" src="https://img.icons8.com/ios-glyphs/30/FFFFFF/instagram-circle.png" alt="instagram-circle"/>
+    </footer>
+ </div>
+</body>
+</html>
